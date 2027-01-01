@@ -57,6 +57,18 @@
   </p>
 </div>
 
+<div align="center">
+  <h2 style="color: #6B5B95;">
+    Check out my side project (currently under development):
+  </h2>
+
+  <p>
+    <a href="https://timeline-atlas.netlify.app/" style="font-size: 18px" target="_blank">
+      Timeline Atlas
+    </a>
+  </p>
+</div>
+
 <!--
 <h2 align="center" style="color: #FF6F61;">🚩 Recent Projects</h2>
 
