@@ -38,7 +38,7 @@
     <img src="https://img.shields.io/github/followers/Fcharki?label=Followers&style=for-the-badge&logo=github&color=181717&logoColor=white" alt="GitHub followers" />
   </a>
 </p>
-<br>
+
 <!-- About -->
 <h2 align="center" style="color: #FF6F61;">🚀 About Me</h2>
 <p align="center" style="max-width: 720px; margin: 0 auto; line-height: 1.7;">
@@ -48,7 +48,7 @@
   search, and local LLM inference - and shipping them as systems that hold up
   outside a demo.
 </p>
-<br>
+
 <!-- Currently learning -->
 <div align="center">
   <h2 style="color: #6B5B95;">🌱 Currently Learning</h2>
@@ -229,7 +229,7 @@
     </td>
   </tr>
 </table>
-<br>
+
 <h2 align="center" style="color: #FF6F61;">📫 Let's Connect</h2>
 
 <p align="center" style="max-width: 640px; margin: 0 auto 16px auto; line-height: 1.7;">
