@@ -145,7 +145,6 @@
 
 </div>
 -->
-<br>
 <!-- Tech stack -->
 <h2 align="center" style="color: #FF6F61;">🛠️ Technologies &amp; Tools</h2>
 <table width="100%">
